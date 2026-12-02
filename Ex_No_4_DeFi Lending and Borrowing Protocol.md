@@ -94,4 +94,5 @@ Introduces risk management: overcollateralization and liquidation.
 Directly related to DeFi protocols like Aave and Compound.
 
 # RESULT : 
+<img width="1915" height="1018" alt="image" src="https://github.com/user-attachments/assets/fa4de086-3f05-4035-b778-1726c4036a40" />
 
