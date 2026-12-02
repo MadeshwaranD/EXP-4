@@ -95,4 +95,5 @@ Directly related to DeFi protocols like Aave and Compound.
 
 # RESULT : 
 
-![Uploading image.png…]()
+<img width="1917" height="1025" alt="Screenshot 2026-12-02 124405" src="https://github.com/user-attachments/assets/6fb211a6-4f6d-459b-b464-4b11f4100bc0" />
+
